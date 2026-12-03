@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Excluir conta — Doc.Play</title>
-  <meta name="description" content="Como pedir a exclusão da sua conta e dos seus dados no Doc.Play.">
+  <meta name="description" content="Exclua sua conta do Doc.Play e os dados ligados a ela.">
   <meta name="theme-color" content="#002338">
   <link rel="icon" type="image/png" href="img/icone.png">
   <link rel="apple-touch-icon" href="img/icone.png">
@@ -23,23 +23,48 @@
 
   <main>
     <article class="cartao">
-      <h1>Excluir sua conta</h1>
-      <p>Você pode pedir a exclusão da sua conta do Doc.Play e dos dados ligados a ela a qualquer momento.</p>
+      <h1>Excluir sua conta do Doc.Play</h1>
+      <p>Você pode excluir sua conta do Doc.Play, da Nepre Consulting, e os dados ligados a ela a qualquer momento. A exclusão é imediata e definitiva.</p>
 
-      <h2>Como pedir</h2>
-      <ol class="passos">
-        <li>Envie um e-mail para <a href="mailto:nepreconsulting@nepreconsulting.com?subject=Doc.Play%20-%20Exclus%C3%A3o%20de%20conta">nepreconsulting@nepreconsulting.com</a> com o assunto <strong>"Doc.Play - Exclusão de conta"</strong>.</li>
-        <li>Informe no e-mail o seu <strong>nome de usuário</strong> no aplicativo.</li>
-        <li>Respondemos em até <strong>15 dias</strong>, confirmando a exclusão.</li>
-      </ol>
-      <p><a class="botao" href="mailto:nepreconsulting@nepreconsulting.com?subject=Doc.Play%20-%20Exclus%C3%A3o%20de%20conta&amp;body=Nome%20de%20usu%C3%A1rio%3A%20">Pedir exclusão por e-mail</a></p>
+      <h2>Pelo aplicativo</h2>
+      <p>Abra o Doc.Play e vá em <strong>Perfil → Excluir conta</strong>. Confirme sua senha e pronto.</p>
+
+      <h2>Sem o aplicativo</h2>
+      <p>Informe seu nome de usuário e sua senha do Doc.Play.</p>
+
+      <form id="form-exclusao" class="formulario" novalidate>
+        <label for="usuario">Nome de usuário</label>
+        <input id="usuario" name="username" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+
+        <label for="senha">Senha</label>
+        <input id="senha" name="password" type="password" autocomplete="current-password" required>
+
+        <label class="confirmacao">
+          <input id="confirmo" type="checkbox" required>
+          <span>Entendo que a exclusão é definitiva: minha conta e minhas respostas da Pesquisa serão apagadas e não poderão ser recuperadas.</span>
+        </label>
+
+        <button type="submit" class="botao botao-perigo" id="botao-excluir">Excluir minha conta</button>
+
+        <p id="mensagem" class="mensagem" role="status" aria-live="polite" hidden></p>
+      </form>
+
+      <div id="sucesso" class="destaque sucesso" hidden>
+        <p><strong>Conta excluída.</strong> Sua conta e seus dados foram apagados. Se o app ainda estiver instalado no seu aparelho, você pode desinstalá-lo para apagar também os dados guardados nele.</p>
+      </div>
+
+      <p class="alternativa">Esqueceu a senha? Recupere pelo app, ou escreva para <a href="mailto:nepreconsulting@nepreconsulting.com?subject=Doc.Play%20-%20Excluir%20conta&amp;body=Nome%20de%20usu%C3%A1rio%3A%20">nepreconsulting@nepreconsulting.com</a> com o assunto "Excluir conta" e seu nome de usuário. Respondemos em até 15 dias.</p>
 
       <h2>O que é apagado</h2>
       <ul>
-        <li><strong>Dados da conta</strong> (nome de usuário e senha): apagados.</li>
-        <li><strong>Respostas da Pesquisa de avaliação:</strong> apagadas ou anonimizadas, sem nenhuma ligação com você, apenas para fins estatísticos.</li>
-        <li><strong>Registros de acesso</strong> (endereço IP, data e hora): mantidos por até 6 meses, como exige o Marco Civil da Internet, e depois apagados.</li>
-        <li><strong>Dados no seu aparelho</strong> (token de login, troféus, idioma e tema): são apagados quando você desinstala o app.</li>
+        <li><strong>Sua conta:</strong> nome de usuário e senha.</li>
+        <li><strong>Suas respostas da Pesquisa de avaliação</strong> ligadas à conta. Fica apenas uma cópia anônima, sem nenhuma ligação com você, usada só nas estatísticas.</li>
+      </ul>
+
+      <h2>O que fica guardado</h2>
+      <ul>
+        <li><strong>Registros de acesso</strong> (endereço IP, data e hora): por 6 meses, como exige o Marco Civil da Internet. Depois são apagados.</li>
+        <li><strong>Dados no seu aparelho</strong> (troféus, idioma e tema): o app apaga quando você exclui a conta por ele. Se excluir por aqui, eles somem quando você desinstalar o app.</li>
       </ul>
 
       <p>Mais detalhes na <a href="privacidade.html">Política de Privacidade</a>.</p>
@@ -51,5 +76,6 @@
     <p><a href="privacidade.html">Privacidade</a> · <a href="termos.html">Termos de Uso</a> · <a href="excluir-conta.html">Excluir conta</a></p>
   </footer>
 
+  <script src="excluir-conta.js"></script>
 </body>
 </html>

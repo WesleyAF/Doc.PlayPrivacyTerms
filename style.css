@@ -237,6 +237,46 @@ tbody td:first-child { font-weight: 700; color: var(--marinho); }
 }
 .botao:hover { background: var(--azul-escuro); color: var(--branco); }
 
+/* Formulário de exclusão */
+.formulario {
+  display: grid;
+  gap: 6px;
+  max-width: 440px;
+  margin: 8px 0 20px;
+}
+.formulario label { font-weight: 700; color: var(--marinho); font-size: 15px; margin-top: 8px; }
+.formulario input[type="text"],
+.formulario input[type="password"] {
+  font: inherit;
+  padding: 12px 14px;
+  border: 1.5px solid var(--borda);
+  border-radius: 10px;
+  background: var(--branco);
+  color: var(--texto);
+}
+.formulario input:focus {
+  outline: none;
+  border-color: var(--azul);
+  box-shadow: 0 0 0 3px rgba(0, 150, 222, .2);
+}
+.formulario .confirmacao {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-weight: 400;
+  color: var(--texto);
+  margin: 12px 0 8px;
+}
+.formulario .confirmacao input { width: 18px; height: 18px; margin-top: 4px; flex: none; accent-color: var(--azul); }
+.formulario .botao { border: none; cursor: pointer; font: inherit; font-weight: 700; justify-self: start; }
+.botao-perigo { background: #d93b3b; }
+.botao-perigo:hover { background: #b82e2e; }
+.botao:disabled { opacity: .6; cursor: wait; }
+.mensagem { margin: 8px 0 0; padding: 10px 14px; border-radius: 10px; font-size: 15px; }
+.mensagem.erro { background: #fdecec; color: #8a1f1f; border: 1px solid #f3c2c2; }
+.sucesso { background: #e8f8ee; border-left-color: #1e9e57; }
+.alternativa { font-size: 15px; color: var(--texto-suave); }
+
 ol.passos { padding-left: 22px; }
 ol.passos li { margin-bottom: 10px; }
 
